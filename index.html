@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>报表管理平台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="logo">
+          <span class="logo-mark">BI</span>
+          <div>
+            <h1>报表管理</h1>
+            <p>数据驱动决策</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <div class="nav-section">
+            <h2>核心模块</h2>
+            <a class="nav-item active" href="#">仪表盘</a>
+            <a class="nav-item" href="#">报表目录</a>
+            <a class="nav-item" href="#">报表设计</a>
+            <a class="nav-item" href="#">数据建模</a>
+          </div>
+          <div class="nav-section">
+            <h2>管理中心</h2>
+            <a class="nav-item" href="#">权限管理</a>
+            <a class="nav-item" href="#">发布管理</a>
+            <a class="nav-item" href="#">调度任务</a>
+            <a class="nav-item" href="#">系统设置</a>
+          </div>
+          <div class="nav-section">
+            <h2>运维工具</h2>
+            <a class="nav-item" href="#">数据监控</a>
+            <a class="nav-item" href="#">日志中心</a>
+            <a class="nav-item" href="#">告警策略</a>
+          </div>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="user">
+            <div class="avatar">JD</div>
+            <div>
+              <strong>张钰</strong>
+              <span>数据运营</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <h2>报表管理平台</h2>
+            <p>统一管理数据源、报表目录、权限与发布</p>
+          </div>
+          <div class="topbar-actions">
+            <input id="search" type="search" placeholder="搜索模块或任务" />
+            <button class="primary">新建报表</button>
+          </div>
+        </header>
+
+        <section class="section">
+          <div class="section-title">
+            <h3>快速入口</h3>
+            <span id="quick-count">共 8 个入口</span>
+          </div>
+          <div id="quick-grid" class="card-grid"></div>
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <h3>常用任务</h3>
+            <span id="task-count">共 10 项任务</span>
+          </div>
+          <div id="task-grid" class="task-grid"></div>
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <h3>运行概览</h3>
+            <span>今日</span>
+          </div>
+          <div class="overview">
+            <div class="overview-card">
+              <h4>今日发布</h4>
+              <strong>18</strong>
+              <p>较昨日 +2</p>
+            </div>
+            <div class="overview-card">
+              <h4>活跃报表</h4>
+              <strong>256</strong>
+              <p>近7天 +12</p>
+            </div>
+            <div class="overview-card">
+              <h4>刷新任务</h4>
+              <strong>64</strong>
+              <p>运行中 5</p>
+            </div>
+            <div class="overview-card">
+              <h4>告警</h4>
+              <strong>3</strong>
+              <p>需处理</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section split">
+          <div class="panel">
+            <div class="section-title">
+              <h3>最新报表</h3>
+              <span id="report-count">共 0 份报表</span>
+            </div>
+            <div class="toolbar">
+              <button class="ghost">全部</button>
+              <button class="ghost">待发布</button>
+              <button class="ghost">已发布</button>
+              <button class="ghost">草稿</button>
+            </div>
+            <div id="report-list" class="report-list"></div>
+          </div>
+          <div class="panel">
+            <div class="section-title">
+              <h3>运行动态</h3>
+              <span>近 24 小时</span>
+            </div>
+            <ul id="activity-list" class="activity-list"></ul>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
